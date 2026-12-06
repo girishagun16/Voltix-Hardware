@@ -1,0 +1,8 @@
+{
+  "name": "Remix Voltix Electronics \u0026 Rural Logistics Platform",
+  "description": "Responsive e-commerce store for electronics featuring live search, category filters, interactive cart, and a dedicated accessible rural logistics authentication portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
